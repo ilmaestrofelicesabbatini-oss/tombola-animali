@@ -2,7 +2,7 @@
 
 **Una tombola gratuita per classi e famiglie, in cui ogni animale estratto compare in un cerchio dorato, si muove e viene letto ad alta voce.**
 
-▶ **Gioca subito:** [INCOLLA QUI IL LINK DELLA TOMBOLA DOPO LA PUBBLICAZIONE]
+▶ **Gioca subito:** https://ilmaestrofelicesabbatini-oss.github.io/tombola-animali/
 🎬 **Video tutorial (circa 4 minuti):** https://youtu.be/5HRJ1TJusIs
 
 Creata da **Felice Sabbatini**.
